@@ -1,0 +1,76 @@
+This is the reminder schedule I planned. Reminders to do a lesson play 3 times a day - at 9:00 PM, 
+9:15 PM and 9:30 PM - both in Polish and in Spanish one after another. 
+
+After reboot (plugging in the socket again for example) a correct sound should play (either one
+of the reminders for the current timeslot or congrats message for the current timeslot). 
+---------------------------------------------
+        sound/data directory content: 
+---------------------------------------------
+
+Reminders: 
+
+9:00 PM
+PL: Krzysiu! czas na twoją lekcję hiszpańskiego!
+SP: Krzysiu, ¡es hora de tu clase de español!
+
+9:15 PM
+PL: Hola, señor! pamiętasz o mnie? to tylko parę minut — twoja żona poczeka.
+SP: ¡Hola, señor! ¿Te acuerdas de mí? Solo serán unos minutos; tu esposa esperará.
+
+9:30 PM
+PL: No dobra, przesadziłeś — lekcja sama się nie zrobi. obiecuję, że potem będziesz mógł zjeść sezamki… albo coś równie pysznego.
+SP: Bueno, te pasaste; la lección no se aprende sola. Te prometo que después podrás comer semillas de sésamo… o algo igual de delicioso.
+
+When a lesson is done (check every 30s):
+
+if done between 00:00–08:00
+PL: Brawo Ty! jesteś GOAT-em! Lekcja zrobiona tak z rana? To będzie produktywny dzień!
+SP: ¡Bravo! ¡Eres una GOAT! ¿Clase hecha tan temprano? ¡Va a ser un día productivo!
+
+08:00–19:30
+PL: Świetnie! masz cały wieczór dla siebie — albo dla Renaty.
+SP: ¡Genial! Tienes toda la noche para ti… o para Renata.
+
+19:30–23:59
+PL: Ekstra! nie trać tempa! Chcę usłyszeć cię jutro, bo takiego streak'a szkoda przerywać...
+SP: ¡Super! ¡No pierdas el ritmo! Quiero escucharte mañana, porque da pena interrumpir una racha así...
+
+
+---------------------------------------------
+        sound/data directory file names: 
+---------------------------------------------
+
+sound/data/Not_done:
+
+21:00
+
+PL = Reminders_converted\Not_done\9pm_pl.wav
+SP = Reminders_converted\Not_done\9pm_sp.wav
+
+21:15
+
+PL = Reminders_converted\Not_done\9pm15_pl.wav
+SP = Reminders_converted\Not_done\9pm15_sp.wav
+
+21:30
+
+PL = Reminders_converted\Not_done\9pm30_pl.wav
+SP = Reminders_converted\Not_done\9pm30_sp.wav
+
+
+sound/data/Done:
+
+00:00–08:00
+
+PL = Reminders_converted\Done\0_8_pl.wav
+SP = Reminders_converted\Done\0_8_sp.wav
+
+08:00–19:30
+
+PL = Reminders_converted\Done\8_7pm30_pl.wav
+SP = Reminders_converted\Done\8_7pm30_sp.wav
+
+19:30–23:59
+
+PL = Reminders_converted\Done\7pm30_11pm59_pl.wav
+SP = Reminders_converted\Done\7pm30_11pm59_sp.wav
